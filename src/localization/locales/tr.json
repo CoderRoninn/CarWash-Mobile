@@ -1,0 +1,21 @@
+{
+  "login": {
+    "header": {
+      "brand": "ARIN",
+      "tagline": "Oto Bakım & Yıkama"
+    },
+    "intro": {
+      "headline": "Aracınız için{{lineBreak}}profesyonel bakım.",
+      "description": "Oto yıkama, detaylı temizlik ve{{lineBreak}}koruyucu bakım hizmetleri tek uygulamada."
+    },
+    "form": {
+      "phoneLabel": "Cep Telefonu",
+      "phoneCountryCode": "+90",
+      "phonePlaceholder": "(532) 418 90 24",
+      "sendVerificationCode": "Doğrulama Kodu Gönder",
+      "or": "veya",
+      "continueWithGoogle": "Google ile devam et",
+      "continueWithApple": "Apple ile devam et"
+    }
+  }
+}
