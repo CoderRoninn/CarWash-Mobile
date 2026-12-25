@@ -1,4 +1,4 @@
-import type { LayoutSize } from '../const/theme';
+import { SIZES, TYPOGRAPHY, type LayoutSize } from '../const/theme';
 
 const TABLET_BREAKPOINT = 600;
 
@@ -16,3 +16,15 @@ export const getResponsiveLayout = (width: number): ResponsiveLayout => {
     size: isTabletLayout ? 'large' : 'regular',
   };
 };
+
+// Selects shared theme values for the current layout size.
+export const getLayoutTheme = (size: LayoutSize) => ({
+  isLarge: size === 'large',
+  control: SIZES.control[size],
+  typography: TYPOGRAPHY[size],
+  icons: {
+    arrow: SIZES.icon.arrow[size],
+    social: SIZES.icon.social[size],
+    arrowBackground: SIZES.icon.arrowBackground[size],
+  },
+});
