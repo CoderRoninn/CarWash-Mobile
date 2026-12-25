@@ -1,10 +1,10 @@
 import { StyleSheet } from 'react-native';
 import { COLORS, SIZES, SPACING, type LayoutSize } from '../../../const/theme';
-import { getLayoutTheme } from '../../../utils/responsive';
+import { createResponsiveStyles, getLayoutTheme } from '../../../utils/responsive';
 
 // Creates the header styles for each supported layout size.
 const createStyles = (size: LayoutSize) => {
-  const { isLarge, typography } = getLayoutTheme(size);
+  const { typography } = getLayoutTheme(size);
 
   return StyleSheet.create({
     brand: {
@@ -13,7 +13,7 @@ const createStyles = (size: LayoutSize) => {
       gap: SPACING.large,
     },
     logo: {
-      width: isLarge ? SIZES.logo.tablet : SIZES.logo.phone,
+      width: SIZES.logo[size],
       aspectRatio: SIZES.logo.aspectRatio,
     },
     brandText: {
@@ -30,9 +30,6 @@ const createStyles = (size: LayoutSize) => {
   });
 };
 
-const styles = {
-  regular: createStyles('regular'),
-  large: createStyles('large'),
-};
+const styles = createResponsiveStyles(createStyles);
 
 export default styles;
