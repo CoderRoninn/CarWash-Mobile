@@ -5,15 +5,16 @@ import LoginForm from '../../components/login/LoginForm';
 import LoginHeader from '../../components/login/LoginHeader';
 import LoginIntro from '../../components/login/LoginIntro';
 import { getResponsiveLayout } from '../../utils/responsive';
-import styles from './styles';
+import loginStyles from './styles';
 
 const Login = () => {
   const { width } = useWindowDimensions();
-  const { isTabletLayout, size } = getResponsiveLayout(width);
+  const { size } = getResponsiveLayout(width);
+  const styles = loginStyles[size];
 
   return (
     <SafeAreaView style={styles.container}>
-      <View style={[styles.column, isTabletLayout && styles.tabletColumn]}>
+      <View style={styles.column}>
         <LoginHeader size={size} />
         <LoginCar />
         <LoginIntro size={size} width={width} />
