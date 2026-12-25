@@ -13,8 +13,8 @@ const styles = StyleSheet.create({
     gap: SPACING.extraLarge,
   },
   tabletColumn: {
-    paddingVertical: SPACING.giant,
-    gap: SPACING.massive,
+    paddingVertical: SPACING.huge,
+    gap: SPACING.huge,
   },
 });
 
