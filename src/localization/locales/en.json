@@ -1,4 +1,43 @@
 {
+  "tabs": {
+    "home": "Home",
+    "appointments": "Appointments",
+    "vehicles": "My Vehicles",
+    "profile": "Profile"
+  },
+  "home": {
+    "header": {
+      "notifications": "Notifications",
+      "profile": "Profile",
+      "backHint": "Returns to the previous screen."
+    },
+    "intro": {
+      "welcome": "WELCOME",
+      "headline": "What does your car{{lineBreak}}need today?"
+    },
+    "banner": "PROFESSIONAL\nCAR CARE SERVICES",
+    "vehicle": {
+      "title": "MY VEHICLE",
+      "change": "Change",
+      "lastWash": "Last wash: 9 days ago",
+      "recommendation": "Recommended: Exterior wash"
+    },
+    "actions": {
+      "title": "Quick Actions",
+      "pickup": "Pick Up My Car",
+      "trackCar": "Track My Car",
+      "quickBooking": "Quick Booking",
+      "washHistory": "Wash History"
+    },
+    "lastService": {
+      "title": "Last Service",
+      "name": "Interior & Exterior Detailing",
+      "date": "December 15, 2026",
+      "paid": "Amount paid",
+      "amount": "₺650",
+      "rebook": "Book Again"
+    }
+  },
   "login": {
     "header": {
       "brand": "ARIN",
