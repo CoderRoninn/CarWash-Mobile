@@ -29,7 +29,11 @@ export const ICON_SIZES = {
 // Component sizes use the phone layout as a base and round larger layouts
 export const SIZES = {
   contentWidth: '90%',
-  logo: { phone: 56, tablet: 64, aspectRatio: 56 / 42 },
+  logo: {
+    regular: 56,
+    large: 64,
+    aspectRatio: 56 / 42,
+  },
   loginCar: { width: '100%', aspectRatio: 800 / 465 },
   border: 1,
   control: {
