@@ -1,7 +1,9 @@
+import { NavigationContainer } from '@react-navigation/native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import RootNavigator from './src/navigation/RootNavigator';
 import './src/localization';
-import Login from './src/screens/Login';
+
 
 const App = () => {
   return (
@@ -9,7 +11,9 @@ const App = () => {
     <SafeAreaProvider>
       {/* Dark status bar icons */}
       <StatusBar style="dark" />
-      <Login />
+      <NavigationContainer>
+        <RootNavigator />
+      </NavigationContainer>
     </SafeAreaProvider>
   );
 };
