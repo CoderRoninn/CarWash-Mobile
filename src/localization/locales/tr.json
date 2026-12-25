@@ -1,4 +1,43 @@
 {
+  "tabs": {
+    "home": "Ana Sayfa",
+    "appointments": "Randevular",
+    "vehicles": "Araçlarım",
+    "profile": "Profil"
+  },
+  "home": {
+    "header": {
+      "notifications": "Bildirimler",
+      "profile": "Profil",
+      "backHint": "Önceki ekrana döner."
+    },
+    "intro": {
+      "welcome": "HOŞ GELDİNİZ",
+      "headline": "Aracınız bugün{{lineBreak}}nasıl bakım ister?"
+    },
+    "banner": "PROFESYONEL\nOTO BAKIM HİZMETLERİ",
+    "vehicle": {
+      "title": "KAYITLI ARACIM",
+      "change": "Değiştir",
+      "lastWash": "Son yıkama: 9 gün önce",
+      "recommendation": "Önerilen bakım: Dış yıkama"
+    },
+    "actions": {
+      "title": "Hızlı İşlemler",
+      "pickup": "Kapıma Gelsin",
+      "trackCar": "Arabamı Takip Et",
+      "quickBooking": "Hızlı Randevu",
+      "washHistory": "Yıkama Geçmişim"
+    },
+    "lastService": {
+      "title": "Son Hizmetim",
+      "name": "İç & Dış Detaylı Yıkama",
+      "date": "15 Aralık 2026",
+      "paid": "Ödenen tutar",
+      "amount": "₺650",
+      "rebook": "Tekrar Randevu Al"
+    }
+  },
   "login": {
     "header": {
       "brand": "ARIN",
