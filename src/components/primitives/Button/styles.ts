@@ -1,6 +1,6 @@
 import { StyleSheet, type ViewStyle } from 'react-native';
 import { COLORS, SIZES, SPACING, type LayoutSize } from '../../../const/theme';
-import { getLayoutTheme } from '../../../utils/responsive';
+import { createResponsiveStyles, getLayoutTheme } from '../../../utils/responsive';
 
 // Combines shared dimensions with the styles of each button variant.
 const createStyles = (size: LayoutSize) => {
@@ -52,9 +52,6 @@ const createStyles = (size: LayoutSize) => {
   };
 };
 
-const styles = {
-  regular: createStyles('regular'),
-  large: createStyles('large'),
-};
+const styles = createResponsiveStyles(createStyles);
 
 export default styles;
