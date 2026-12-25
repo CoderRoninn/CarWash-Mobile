@@ -1,0 +1,21 @@
+{
+  "login": {
+    "header": {
+      "brand": "ARIN",
+      "tagline": "Car Care & Wash"
+    },
+    "intro": {
+      "headline": "Professional care{{lineBreak}}for your vehicle.",
+      "description": "Car washing, detailing and{{lineBreak}}protective care services in one app."
+    },
+    "form": {
+      "phoneLabel": "Mobile Phone",
+      "phoneCountryCode": "+90",
+      "phonePlaceholder": "(532) 418 90 24",
+      "sendVerificationCode": "Send Verification Code",
+      "or": "or",
+      "continueWithGoogle": "Continue with Google",
+      "continueWithApple": "Continue with Apple"
+    }
+  }
+}
