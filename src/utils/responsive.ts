@@ -1,10 +1,10 @@
-import type { ControlSize } from '../const/theme';
+import type { LayoutSize } from '../const/theme';
 
 const TABLET_BREAKPOINT = 600;
 
 type ResponsiveLayout = {
   isTabletLayout: boolean;
-  size: ControlSize;
+  size: LayoutSize;
 };
 
 // Selects the layout size using the current window width.
