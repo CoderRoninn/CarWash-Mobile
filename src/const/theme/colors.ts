@@ -12,4 +12,7 @@ export const COLORS = {
   border: '#D4CCC6',
   divider: '#B9B2AD',
   inputSeparator: '#BFB8B2',
+  banner: '#F1E9E4',
+  accent: '#FF271B',
+  plateStrip: '#064DDB',
 } as const;
