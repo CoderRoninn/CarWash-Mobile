@@ -36,6 +36,13 @@ export const SIZES = {
     regular: { height: CONTROL_HEIGHTS.medium, radius: BORDER_RADII.large },
     large: { height: CONTROL_HEIGHTS.extraLarge, radius: BORDER_RADII.extraLarge },
   },
+  // Divider heights between the country code and phone number.
+  phoneInput: {
+    separatorHeight: {
+      regular: 24,
+      large: 28,
+    },
+  },
   icon: {
     arrow: { regular: ICON_SIZES.small, large: ICON_SIZES.medium },
     social: { regular: ICON_SIZES.medium, large: ICON_SIZES.large },
