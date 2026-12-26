@@ -1,8 +1,12 @@
 import { StyleSheet } from 'react-native';
-import { SIZES } from '../../../const/theme';
+
+const IMAGE_ASPECT_RATIO = 800 / 465;
 
 const styles = StyleSheet.create({
-  image: SIZES.loginCar,
+  image: {
+    width: '100%',
+    aspectRatio: IMAGE_ASPECT_RATIO,
+  },
 });
 
 export default styles;

@@ -7,7 +7,6 @@ const LoginCar = () => (
     source={LOGIN_CAR_IMAGE}
     style={styles.image}
     contentFit="contain"
-    accessible={false}
   />
 );
 
