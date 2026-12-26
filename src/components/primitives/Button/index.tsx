@@ -1,25 +1,53 @@
-import { Pressable, Text } from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import { Pressable, Text, View } from 'react-native';
+import { SPACING } from '../../../const/theme';
 import type { ButtonProps } from './props';
-import buttonStyles from './styles';
+import styles from './styles';
+
+export const ButtonArrow = () => {
+  return (
+    <View style={styles.arrow}>
+      <Ionicons name="arrow-forward" style={styles.arrowIcon} />
+    </View>
+  );
+};
 
 const Button = ({
   label,
   variant,
-  size = 'regular',
+  onPress,
   leadingIcon,
   trailingIcon,
 }: ButtonProps) => {
-  const styles = buttonStyles[size][variant];
+  const isPrimary = variant === 'primary' || variant === 'primaryCentered';
+  const isQuickAction = variant === 'quickAction';
+  const isCentered = variant === 'primaryCentered';
 
   return (
     <Pressable
-      disabled
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      style={styles.container}
+      disabled={!onPress}
+      hitSlop={isQuickAction ? SPACING.extraSmall : undefined}
+      onPress={onPress}
+      style={[
+        styles.container,
+        isPrimary ? styles.primary : styles.outline,
+        isCentered && styles.primaryCentered,
+        isQuickAction && styles.quickAction,
+      ]}
     >
       {leadingIcon}
-      <Text style={styles.label}>{label}</Text>
+      <Text
+        style={[
+          styles.label,
+          isPrimary && styles.primaryLabel,
+          isQuickAction && styles.quickActionLabel,
+          isCentered && styles.centeredLabel,
+        ]}
+        numberOfLines={isQuickAction ? 1 : undefined}
+        adjustsFontSizeToFit={isQuickAction}
+      >
+        {label}
+      </Text>
       {trailingIcon}
     </Pressable>
   );
