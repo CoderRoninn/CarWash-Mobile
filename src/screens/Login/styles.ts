@@ -1,25 +1,13 @@
 import { StyleSheet } from 'react-native';
-import { COLORS, SIZES, SPACING, type LayoutSize } from '../../const/theme';
-import { createResponsiveStyles, getLayoutTheme } from '../../utils/responsive';
+import { COLORS, SPACING } from '../../const/theme';
+import { isTablet } from '../../utils/responsive';
 
-// Creates the screen styles for each supported layout size.
-const createStyles = (size: LayoutSize) => {
-  const { isLarge } = getLayoutTheme(size);
-
-  return StyleSheet.create({
-    container: {
-      flex: 1,
-      backgroundColor: COLORS.background,
-      alignItems: 'center',
-    },
-    column: {
-      width: SIZES.contentWidth,
-      paddingVertical: isLarge ? SPACING.huge : SPACING.extraLarge,
-      gap: isLarge ? SPACING.huge : SPACING.extraLarge,
-    },
-  });
-};
-
-const styles = createResponsiveStyles(createStyles);
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: COLORS.background,
+    gap: isTablet ? SPACING.huge : SPACING.extraLarge,
+  },
+});
 
 export default styles;
