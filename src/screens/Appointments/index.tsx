@@ -1,10 +1,10 @@
-import { useTranslation } from 'react-i18next';
-import TabPlaceholder from '../../components/primitives/TabPlaceholder';
+import { Text, View } from 'react-native';
+import styles from './styles';
 
-const Appointments = () => {
-  const { t } = useTranslation();
-
-  return <TabPlaceholder title={t('tabs.appointments')} />;
-};
+const Appointments = () => (
+  <View style={styles.container}>
+    <Text style={styles.title}>Merhaba</Text>
+  </View>
+);
 
 export default Appointments;
