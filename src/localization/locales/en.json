@@ -6,11 +6,6 @@
     "profile": "Profile"
   },
   "home": {
-    "header": {
-      "notifications": "Notifications",
-      "profile": "Profile",
-      "backHint": "Returns to the previous screen."
-    },
     "intro": {
       "welcome": "WELCOME",
       "headline": "What does your car{{lineBreak}}need today?"

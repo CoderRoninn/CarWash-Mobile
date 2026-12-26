@@ -6,11 +6,6 @@
     "profile": "Profil"
   },
   "home": {
-    "header": {
-      "notifications": "Bildirimler",
-      "profile": "Profil",
-      "backHint": "Önceki ekrana döner."
-    },
     "intro": {
       "welcome": "HOŞ GELDİNİZ",
       "headline": "Aracınız bugün{{lineBreak}}nasıl bakım ister?"
