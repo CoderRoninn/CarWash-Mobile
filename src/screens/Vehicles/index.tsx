@@ -1,10 +1,10 @@
-import { useTranslation } from 'react-i18next';
-import TabPlaceholder from '../../components/primitives/TabPlaceholder';
+import { Text, View } from 'react-native';
+import styles from './styles';
 
-const Vehicles = () => {
-  const { t } = useTranslation();
-
-  return <TabPlaceholder title={t('tabs.vehicles')} />;
-};
+const Vehicles = () => (
+  <View style={styles.container}>
+    <Text style={styles.title}>Merhaba</Text>
+  </View>
+);
 
 export default Vehicles;
