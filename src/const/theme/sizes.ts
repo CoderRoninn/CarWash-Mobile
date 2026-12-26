@@ -1,5 +1,6 @@
 // Shared minimum control heights.
 export const CONTROL_HEIGHTS = {
+  extraSmall: 44,
   small: 48,
   medium: 52,
   large: 56,
@@ -16,42 +17,29 @@ export const BORDER_RADII = {
   huge: 24,
 } as const;
 
-// Shared icon sizes, including an intermediate size for larger layouts.
+// Shared icon sizes.
 export const ICON_SIZES = {
   extraSmall: 16,
   small: 20,
   medium: 24,
   large: 28,
   extraLarge: 32,
-  huge: 48,
+  huge: 40,
+  massive: 48,
 } as const;
 
-// Component sizes use the phone layout as a base and round larger layouts
-export const SIZES = {
-  contentWidth: '90%',
-  logo: {
-    regular: 56,
-    large: 64,
-    aspectRatio: 56 / 42,
-  },
-  loginCar: { width: '100%', aspectRatio: 800 / 465 },
-  border: 1,
-  control: {
-    regular: { height: CONTROL_HEIGHTS.medium, radius: BORDER_RADII.large },
-    large: { height: CONTROL_HEIGHTS.extraLarge, radius: BORDER_RADII.extraLarge },
-  },
-  // Divider heights between the country code and phone number.
-  phoneInput: {
-    separatorHeight: {
-      regular: 24,
-      large: 28,
-    },
-  },
-  icon: {
-    arrow: { regular: ICON_SIZES.small, large: ICON_SIZES.medium },
-    social: { regular: ICON_SIZES.medium, large: ICON_SIZES.large },
-    arrowBackground: { regular: 32, large: 40 },
-  },
+// Shared font sizes on the four-unit grid.
+export const FONT_SIZES = {
+  extraSmall: 12,
+  small: 16,
+  medium: 20,
+  large: 24,
+  extraLarge: 28,
+  huge: 36,
+  display: 44,
 } as const;
 
-export type LayoutSize = keyof typeof SIZES.control;
+// Shared border widths.
+export const BORDER_WIDTHS = {
+  thin: 1,
+} as const;
