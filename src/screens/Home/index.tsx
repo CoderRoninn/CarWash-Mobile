@@ -1,5 +1,3 @@
-import { useNavigation } from '@react-navigation/native';
-import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useTranslation } from 'react-i18next';
 import { ScrollView, Text, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,11 +10,11 @@ import HomeVehicleCard from '../../components/home/HomeVehicleCard';
 import { SCREENS } from '../../const/screens';
 import { QUICK_ACTIONS } from '../../data/quickActions';
 import { SAMPLE_VEHICLE } from '../../data/sampleVehicle';
-import type { RootStackParamList } from '../../navigation/types';
+import { useAppNavigation } from '../../navigation/useAppNavigation';
 import styles from './styles';
 
 const Home = () => {
-  const navigation = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
+  const navigation = useAppNavigation();
   const { t } = useTranslation();
   const { width } = useWindowDimensions();
   const horizontalPadding = width * 0.05;
