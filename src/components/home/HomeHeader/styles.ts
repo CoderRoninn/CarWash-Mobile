@@ -1,8 +1,10 @@
 import { StyleSheet } from 'react-native';
-import { BORDER_RADII, BORDER_WIDTHS, COLORS, CONTROL_HEIGHTS, ICON_SIZES, SPACING } from '../../../const/theme';
+import { BORDER_RADII, BORDER_WIDTHS, COLORS, CONTROL_HEIGHTS, ICON_SIZES, SPACING, TYPOGRAPHY } from '../../../const/theme';
 import { isTablet } from '../../../utils/responsive';
 
 const NOTIFICATION_DOT_SIZE = 8;
+const LOGO_WIDTH = isTablet ? 60 : 52;
+const LOGO_ASPECT_RATIO = 56 / 42;
 
 const styles = StyleSheet.create({
   header: {
@@ -13,6 +15,26 @@ const styles = StyleSheet.create({
   },
   brand: {
     flex: 1,
+  },
+  brandContent: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: isTablet ? SPACING.large : SPACING.medium,
+  },
+  logo: {
+    width: LOGO_WIDTH,
+    aspectRatio: LOGO_ASPECT_RATIO,
+  },
+  brandText: {
+    flexShrink: 1,
+  },
+  name: {
+    ...TYPOGRAPHY.heading,
+    color: COLORS.text,
+  },
+  tagline: {
+    ...TYPOGRAPHY.caption,
+    color: COLORS.tagline,
   },
   action: {
     width: isTablet ? CONTROL_HEIGHTS.medium : CONTROL_HEIGHTS.extraSmall,

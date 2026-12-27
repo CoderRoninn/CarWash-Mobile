@@ -1,5 +1,1 @@
-import type { LayoutSize } from '../../../const/theme';
-
-export type LoginHeaderProps = {
-  size: LayoutSize;
-};
+// LoginHeader does not receive any props

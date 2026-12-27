@@ -1,35 +1,31 @@
 import { StyleSheet } from 'react-native';
-import { COLORS, SIZES, SPACING, type LayoutSize } from '../../../const/theme';
-import { createResponsiveStyles, getLayoutTheme } from '../../../utils/responsive';
+import { COLORS, SPACING, TYPOGRAPHY } from '../../../const/theme';
+import { isTablet } from '../../../utils/responsive';
 
-// Creates the header styles for each supported layout size.
-const createStyles = (size: LayoutSize) => {
-  const { typography } = getLayoutTheme(size);
+const LOGO_WIDTH = isTablet ? 64 : 56;
+const LOGO_ASPECT_RATIO = 56 / 42;
 
-  return StyleSheet.create({
-    brand: {
-      flexDirection: 'row',
-      alignItems: 'center',
-      gap: SPACING.large,
-    },
-    logo: {
-      width: SIZES.logo[size],
-      aspectRatio: SIZES.logo.aspectRatio,
-    },
-    brandText: {
-      flexShrink: 1,
-    },
-    name: {
-      ...typography.brand,
-      color: COLORS.text,
-    },
-    tagline: {
-      ...typography.tagline,
-      color: COLORS.tagline,
-    },
-  });
-};
-
-const styles = createResponsiveStyles(createStyles);
+const styles = StyleSheet.create({
+  brand: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: SPACING.large,
+  },
+  logo: {
+    width: LOGO_WIDTH,
+    aspectRatio: LOGO_ASPECT_RATIO,
+  },
+  brandText: {
+    flexShrink: 1,
+  },
+  name: {
+    ...TYPOGRAPHY.heading,
+    color: COLORS.text,
+  },
+  tagline: {
+    ...TYPOGRAPHY.body,
+    color: COLORS.tagline,
+  },
+});
 
 export default styles;

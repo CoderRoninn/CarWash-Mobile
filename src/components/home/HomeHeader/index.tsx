@@ -1,15 +1,30 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Pressable, View } from 'react-native';
+import { Image } from 'expo-image';
+import { useTranslation } from 'react-i18next';
+import { Pressable, Text, View } from 'react-native';
 import { SPACING } from '../../../const/theme';
-import LoginHeader from '../../login/LoginHeader';
 import type { HomeHeaderProps } from './props';
 import styles from './styles';
 
+const ARIN_LOGO = require('../../../../assets/images/arin-logo.svg');
+
 const HomeHeader = ({ onProfilePress }: HomeHeaderProps) => {
+  const { t } = useTranslation();
+
   return (
     <View style={styles.header}>
       <View style={styles.brand}>
-        <LoginHeader variant="compact" />
+        <View style={styles.brandContent}>
+          <Image
+            source={ARIN_LOGO}
+            style={styles.logo}
+            contentFit="contain"
+          />
+          <View style={styles.brandText}>
+            <Text style={styles.name}>{t('login.header.brand')}</Text>
+            <Text style={styles.tagline}>{t('login.header.tagline')}</Text>
+          </View>
+        </View>
       </View>
       <Pressable
         disabled
